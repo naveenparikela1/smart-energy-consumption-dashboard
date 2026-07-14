@@ -1,0 +1,27 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+.venv/
+venv/
+env/
+.env
+
+# Data (raw dataset is large — link to it, don't commit it)
+data/household_power_consumption.txt
+data/*.zip
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+
+# Power BI temp/cache files
+*.pbix.bak
+~$*.pbix
+
+# IDE
+.vscode/
+.idea/
